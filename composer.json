@@ -104,7 +104,7 @@
     "drupal/views_infinite_scroll": "^2.0",
     "drupal/workbench_email": "^3.0",
     "drupal/yoast_seo": "^2.2",
-    "drupal/core-recommended": "^11"
+    "drupal/core-recommended": "~11.4.0"
   },
   "minimum-stability": "dev",
   "prefer-stable": true,
@@ -117,39 +117,6 @@
     "patchLevel": {
       "drupal/core": "-p2"
     },
-    "patches": {
-      "drupal/core": {
-        "CORS breaks with cache proxies and same origin usage.": "https://www.drupal.org/files/issues/2019-05-02/3001809-always-vary-by-origin-26.patch",
-        "MenuLinkContentAccessControlHandler does not allow view access without admin permission": "https://git.drupalcode.org/project/drupal/-/merge_requests/339.patch",
-        "Allow views attachment display use own pager options": "https://www.drupal.org/files/issues/2020-11-29/2833734-allow-attachment-pager-42.patch",
-        "htmlspecialchars_decode in PHP 8.1 cannot be NULL": "https://www.drupal.org/files/issues/2022-12-06/views-style-plugin-base--htmlspecialchars-decode--3325696-2.patch",
-        "Temp. Fix for Big Pipe and Status Messages not using the template": "https://www.drupal.org/files/issues/2025-06-20/3456176-138-missing-status-messages-theme-suggestions.patch",
-        "Always show the Content Moderation form": "https://www.drupal.org/files/issues/2021-10-28/2875843_show-on-published_33.patch",
-        "Fix for Layout Builder + Praragraphs + Content Moderation": "https://www.drupal.org/files/issues/2025-02-19/drupal-core-3047022-115.patch",
-        "Layout Builder Revision Content storage": "https://git.drupalcode.org/project/drupal/-/merge_requests/6959.diff",
-        "Fatal error getCacheTags() on null on admin/content Views displays when views": "https://www.drupal.org/files/issues/2020-09-08/get_cache_tags_null-3169694-2.patch"
-      },
-      "drupal/media_entity_download": {
-        "Fix Layout Builder Compatability": "https://www.drupal.org/files/issues/2022-05-19/media_entity_download-3057444-7.patch"
-      },
-      "drupal/layoutbuilder_search_api": {
-        "3566471 - Add Type Declaration to $sectionStorageManager": "https://git.drupalcode.org/project/layoutbuilder_search_api/-/merge_requests/4.diff"
-      },
-      "drupal/paragraphs": {
-        "3090200 - Patch for reverting revisions": "https://git.drupalcode.org/project/paragraphs/-/merge_requests/265.diff"
-      },
-      "drupal/scheduler": {
-        "3595625 - Circular Dependency Fix": "https://www.drupal.org/files/issues/2026-07-20/scheduler-3595625-circular-dependency.patch"
-      },
-      "drupal/tvi": {
-        "Allow TVI views to respect view permissions.": "https://www.drupal.org/files/issues/2021-07-16/tvi-Views_permissions_not_respected_by_TVI-2758201-29-8.x.patch.txt"
-      },
-      "drupal/views_infinite_scroll": {
-        "infinite scroll does not work for multiple views on a single page": "https://www.drupal.org/files/issues/2021-03-23/2877652-29-fix_views_infinite_scroll_pager_when_multi_views_on_single_page.patch"
-      },
-      "drupal/workbench_email": {
-        "Fix Compatability with Trash Module.": "https://www.drupal.org/files/issues/2026-07-02/workbench_email-3515843-trash-307.patch"
-      }
-    }
+    "patches": []
   }
 }
