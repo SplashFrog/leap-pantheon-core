@@ -31,7 +31,6 @@
     "drupal/autosave_form": "^1.11",
     "drupal/better_exposed_filters": "^8.0",
     "drupal/block_class": "^3.1",
-    "drupal/claro": "^3.0",
     "drupal/coffee": "^2.0",
     "drupal/config_ignore": "^3.4",
     "drupal/config_split": "^2.0",
@@ -47,8 +46,6 @@
     "drupal/field_group": "^5.0@beta",
     "drupal/flood_control": "^3.0",
     "drupal/focal_point": "^2.1",
-    "drupal/gin": "^5.0",
-    "drupal/gin_lb": "^3.0@beta",
     "drupal/google_tag": "^2.0",
     "drupal/imagemagick": "^5.0",
     "drupal/layout_builder_lock": "^2.0@RC",
@@ -67,7 +64,7 @@
     "drupal/pathauto": "^1.15",
     "drupal/pathologic": "^2.0",
     "drupal/redirect": "^1.13",
-    "drupal/redis": "^1.11",
+    "drupal/redis": "^1.11 || ^2.0@beta",
     "drupal/sam": "^2.0",
     "drupal/scheduler": "^2.3",
     "drupal/scheduler_content_moderation_integration": "^4.0@alpha",
@@ -100,33 +97,6 @@
     "patchLevel": {
       "drupal/core": "-p2"
     },
-    "patches": {
-      "drupal/core": {
-        "MenuLinkContentAccessControlHandler does not allow view access without admin permission": "patches/drupal-core-menu-link-content-view-access-mr339.patch",
-        "htmlspecialchars_decode in PHP 8.1 cannot be NULL": "https://www.drupal.org/files/issues/2022-12-06/views-style-plugin-base--htmlspecialchars-decode--3325696-2.patch",
-        "Always show the Content Moderation form": "https://www.drupal.org/files/issues/2021-10-28/2875843_show-on-published_33.patch",
-        "Fix for Layout Builder + Praragraphs + Content Moderation": "https://www.drupal.org/files/issues/2025-02-19/drupal-core-3047022-115.patch",
-        "Layout Builder Revision Content storage": "patches/drupal-core-layout-builder-content-storage.patch",
-        "Fatal error getCacheTags() on null on admin/content Views displays when views": "https://www.drupal.org/files/issues/2020-09-08/get_cache_tags_null-3169694-2.patch"
-      },
-      "drupal/media_entity_download": {
-        "Fix Layout Builder Compatability": "https://www.drupal.org/files/issues/2022-05-19/media_entity_download-3057444-7.patch"
-      },
-      "drupal/paragraphs": {
-        "3090200 - Patch for reverting revisions": "patches/paragraphs-3090200-revert-revisions.patch"
-      },
-      "drupal/scheduler": {
-        "3595625 - Circular Dependency Fix": "https://www.drupal.org/files/issues/2026-07-20/scheduler-3595625-circular-dependency.patch"
-      },
-      "drupal/views_infinite_scroll": {
-        "infinite scroll does not work for multiple views on a single page": "https://www.drupal.org/files/issues/2021-03-23/2877652-29-fix_views_infinite_scroll_pager_when_multi_views_on_single_page.patch"
-      },
-      "drupal/workbench_email": {
-        "Fix Compatability with Trash Module.": "https://www.drupal.org/files/issues/2026-07-02/workbench_email-3515843-trash-307.patch"
-      },
-      "drupal/easy_breadcrumb": {
-        "3601104 - Viewing Node Revision Missing _title_callback (MR 173 rerolled for 2.0.11)": "patches/easy_breadcrumb-revision-title.patch"
-      }
-    }
+    "patches": []
   }
 }
