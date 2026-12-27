@@ -109,6 +109,9 @@
     "drupal/core-recommended": "~11.5.0",
     "guzzlehttp/guzzle": "^7.15.2"
   },
+  "conflict": {
+    "symfony/css-selector": ">=8"
+  },
   "minimum-stability": "dev",
   "prefer-stable": true,
   "config": {
